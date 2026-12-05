@@ -145,4 +145,13 @@ Aplicatia este un prototip educational: valorile senzorilor sunt simulate, datel
 
 ---
 
-**Proiect academic – IDI | Sistem IoT de monitorizare a ocuparii paturilor**
+**Proiect pentru facultate  – IDI | Sistem IoT de monitorizare a ocuparii paturilor**
+
+
+### Proiect realizat de:
+    - Florea Maria
+    - Busca Denisa
+    - Boboc Antonio
+
+
+

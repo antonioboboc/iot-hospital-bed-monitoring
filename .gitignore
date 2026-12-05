@@ -1,0 +1,14 @@
+# Mediu virtual Python
+.venv/
+venv/
+
+# Fisiere cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configurari locale VS Code
+.vscode/
+
+# Fisiere temporare Windows
+Thumbs.db
